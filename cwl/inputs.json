@@ -1,0 +1,9 @@
+{
+  "burst_id": 249435,
+  "polarization": "vv",
+  "sub_swath": "IW2",
+  "temporal_extent": ["2024-08-01", "2024-09-30"],
+  "temporal_baseline": 12,
+  "coherence_window_rg": 10,
+  "coherence_window_az": 2
+}
